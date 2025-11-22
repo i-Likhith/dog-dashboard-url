@@ -1,0 +1,70 @@
+.filter-panel {
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+
+  &__title-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  &__title-icon {
+    color: #1976d2;
+  }
+
+  &__divider {
+    margin-bottom: 24px;
+  }
+
+  &__active-filters {
+    padding: 16px;
+    margin-bottom: 24px;
+    background-color: rgba(25, 118, 210, 0.04);
+  }
+
+  &__active-filters-label {
+    color: #1976d2;
+    font-weight: bold;
+    margin-bottom: 8px;
+    display: block;
+  }
+
+  &__active-filters-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+
+  &__section {
+    margin-bottom: 24px;
+  }
+
+  &__section-title {
+    font-weight: bold;
+    margin-bottom: 8px;
+    display: block;
+  }
+
+  &__price-section {
+    padding: 0 8px;
+  }
+
+  &__price-display {
+    margin-bottom: 16px;
+  }
+
+  &__price-value {
+    color: #1976d2;
+    font-weight: bold;
+  }
+
+  &__slider {
+    .MuiSlider-mark {
+      font-size: 0.7rem;
+    }
+  }
+}
